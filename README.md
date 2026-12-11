@@ -7,7 +7,7 @@
 <p align="center">
   <b>BattleBot de tipo sumo diseñado y construido por el equipo Ctrl+Alt+Destroy</b><br>
   Grado en Robótica · Escola Politécnica Superior de Enxeñaría (EPSE) · USC<br>
-  Asignatura: <a href="https://www.usc.gal/es/estudios/grados/ingenieria-arquitectura/grado-robotica-2a-edicion/20252026/tecnologia-electrica-19946-19042-2-105699">Tecnología eléctrica</a>
+  Asignatura: <a href="https://www.usc.gal/es/estudios/grados/ingenieria-arquitectura/grado-robotica-2a-edicion/20252026/tecnologia-electrica-19946-19042-2-105699">Tecnología eléctrica</a> (curso 2025/2026)
 </p>
 
 <p align="center">
