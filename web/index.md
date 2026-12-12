@@ -3,7 +3,7 @@ layout: page
 title: Inicio
 ---
 
-# Bienvenid@ a la web de Ctrl+Alt+Destroy
+## Te damos la bienvenida a la web de Ctrl+Alt+Destroy
 
 <p align="center">
   <img src="assets/logos/logo_color_sinfondo.png" alt="Logo Ctrl+Alt+Destroy" width="300">
@@ -21,11 +21,11 @@ Proyecto de la asignatura [Tecnología eléctrica](https://www.usc.gal/es/estudi
 
 ---
 
-# Nuestro equipo
+## Nuestro equipo
 
 Aquí puedes conocer a las personas que forman parte del proyecto:
 
-## Carmen Sestelo Arias
+### Carmen Sestelo Arias
 
 GitHub: [@carmensesteloarias](https://github.com/carmensesteloarias)
 
@@ -37,7 +37,7 @@ GitHub: [@carmensesteloarias](https://github.com/carmensesteloarias)
 
 ---
 
-## Brais Maciñeiras Pena
+### Brais Maciñeiras Pena
 
 GitHub: [@braisiiito](https://github.com/braisiiito)
 
@@ -49,7 +49,7 @@ GitHub: [@braisiiito](https://github.com/braisiiito)
 
 ---
 
-## Noelia Castro Rodríguez
+### Noelia Castro Rodríguez
 
 GitHub: [@liln0e](https://github.com/liln0e)
 

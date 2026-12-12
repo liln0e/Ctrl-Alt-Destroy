@@ -4346,7 +4346,7 @@
 				)
 			)
 		)
-		(property "Value" "1km"
+		(property "Value" "1k"
 			(at 142.24 85.09 90)
 			(effects
 				(font
@@ -5152,7 +5152,7 @@
 				)
 			)
 		)
-		(property "Value" "2km"
+		(property "Value" "2k"
 			(at 52.324 72.644 90)
 			(effects
 				(font
@@ -5220,7 +5220,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.22 uf"
+		(property "Value" "0.22µF"
 			(at 196.596 97.536 0)
 			(effects
 				(font
@@ -5288,7 +5288,7 @@
 				)
 			)
 		)
-		(property "Value" "2km"
+		(property "Value" "2k"
 			(at 166.116 89.154 90)
 			(effects
 				(font
@@ -5357,7 +5357,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1 uf"
+		(property "Value" "0.1µF"
 			(at 227.33 101.2189 0)
 			(effects
 				(font
@@ -5562,7 +5562,7 @@
 				)
 			)
 		)
-		(property "Value" "2km"
+		(property "Value" "2k"
 			(at 135.636 89.154 90)
 			(effects
 				(font
@@ -5629,7 +5629,7 @@
 				)
 			)
 		)
-		(property "Value" "1km"
+		(property "Value" "1k"
 			(at 49.53 66.04 90)
 			(effects
 				(font
@@ -5697,7 +5697,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.22 uf"
+		(property "Value" "0.22µF"
 			(at 218.186 94.996 0)
 			(effects
 				(font
@@ -5765,7 +5765,7 @@
 				)
 			)
 		)
-		(property "Value" "1km"
+		(property "Value" "1k"
 			(at 172.72 85.09 90)
 			(effects
 				(font

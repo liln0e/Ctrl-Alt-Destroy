@@ -23,4 +23,27 @@ El diseño electrónico se ha realizado utilizando **KiCad**, permitiendo la org
 
 Las imágenes del diseño de la PCB y de la placa fabricada pueden consultarse en la documentación web del proyecto.
 
+## Conexiones de la ESP32
+
+Pines usados por el código final (`software/sumo_robot_final.ino`):
+
+| Pin (GPIO) | Función |
+|------------|---------|
+| 22 | TRIG del sensor ultrasónico frontal (HC-SR04) |
+| 21 | ECHO del sensor ultrasónico frontal |
+| 32 | TRIG del sensor ultrasónico izquierdo |
+| 33 | ECHO del sensor ultrasónico izquierdo |
+| 25 | TRIG del sensor ultrasónico derecho |
+| 26 | ECHO del sensor ultrasónico derecho |
+| 34 | Sensor de línea (entrada digital) |
+| 15 | STBY del driver de motores TB6612FNG |
+| 5 | PWMA: velocidad del motor A |
+| 0 | AIN1: sentido del motor A |
+| 2 | AIN2: sentido del motor A |
+| 17 | PWMB: velocidad del motor B |
+| 4 | BIN1: sentido del motor B |
+| 16 | BIN2: sentido del motor B |
+
+Durante las pruebas se modificó la conexión del sensor encargado de detectar el suelo, conectándolo al pin **GPIO 34** de la **ESP32**, debido a problemas de detección.
+
 **Responsable principal:** Carmen Sestelo Arias.

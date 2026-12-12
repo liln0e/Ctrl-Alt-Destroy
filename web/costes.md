@@ -3,13 +3,13 @@ layout: page
 title: Costes y materiales
 ---
 
-# Costes del proyecto
+## Costes del proyecto
 
 A continuación se muestra el desglose aproximado de materiales empleados para la construcción del robot del equipo **Ctrl+Alt+Destroy**.
 
 La mayor parte de los componentes fueron adquiridos mediante **AliExpress** y **Amazon**, priorizando opciones económicas y con entrega antes de mayo.
 
-## Desglose de materiales
+### Desglose de materiales
 
 | Componente | Cantidad | Precio (€) | Comentarios |
 |------------|-----------|-------------|--------------|
@@ -30,19 +30,28 @@ La mayor parte de los componentes fueron adquiridos mediante **AliExpress** y **
 | **Fabricación PCB + envío** | 1 | 20,00 | Producción de la PCB y costes de envío |
 | **Chasis impreso en 3D** | 1 | 0,00 | Impreso gratuitamente en la universidad |
 
-## Coste total aproximado
+**Nota:** la tabla recoge el material comprado, que no coincide del todo con el diseño final del esquemático de KiCad (`electronica/sumo_robot.kicad_sch`) y del código (`software/sumo_robot_final.ino`):
 
-**Coste estimado total del proyecto:** **81,50 €**
+- El diseño usa **3 sensores ultrasónicos HC-SR04** (frontal, izquierdo y derecho); en la tabla figura 1.
+- El código lee **un único sensor de línea**, en el pin GPIO 34; en la tabla figuran 4 sensores TCRT5000.
+- El esquemático tiene **3 conectores de 2 pines** y **1 de 3 pines**; en la tabla figura 1 de cada tipo.
+- No aparecen en la tabla el **driver de motores TB6612FNG** (módulo SparkFun ROB-14450), el **regulador LM7805** ni los **condensadores** (2 de 0,22 µF y 1 de 0,1 µF) del esquemático.
 
-### Reparto aproximado entre integrantes
+No consta de dónde salieron estos componentes (por ejemplo, si formaban parte del material comprado a la compañera), así que el coste total no los desglosa.
+
+### Coste total aproximado
+
+**Coste estimado total del proyecto:** **86,50 €**
+
+#### Reparto aproximado entre integrantes
 
 El coste total del material se divide entre los **3 integrantes del equipo**:
 
-**Coste aproximado por persona:** **27,17 €**
+**Coste aproximado por persona:** **28,83 €**
 
 > El precio final puede variar ligeramente debido a gastos de envío o posibles costes adicionales de importación.
 
-## Notas
+### Notas
 
 - Parte de los materiales fueron comprados mediante **AliExpress** para reducir costes y asegurar la llegada antes de mayo.
 - Algunos componentes electrónicos fueron comprados a una compañera del grado por un coste reducido de **5 €**, permitiendo ahorrar dinero respecto a una compra individual.

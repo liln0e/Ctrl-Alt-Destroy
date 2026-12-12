@@ -3,15 +3,15 @@ layout: page
 title: Documentación
 ---
 
-# Documentación del proyecto
+## Documentación del proyecto
 
 En esta sección se recoge la información técnica relacionada con el diseño mecánico, electrónico y software del robot desarrollado por el equipo **Ctrl+Alt+Destroy**.
 
 ---
 
-# Diseño mecánico
+## Diseño mecánico
 
-## Estructura general
+### Estructura general
 
 El robot utiliza un chasis diseñado mediante modelado e impresión 3D, pensado para integrar de forma compacta los elementos electrónicos y mecánicos necesarios para su funcionamiento.
 
@@ -23,7 +23,7 @@ La estructura incluye:
 - Sistema de tracción mediante motores.
 - Espacio para batería, sensores y cableado.
 
-## Archivos mecánicos
+### Archivos mecánicos
 
 En el repositorio se incluyen los siguientes archivos relacionados con el diseño mecánico:
 
@@ -34,7 +34,7 @@ En el repositorio se incluyen los siguientes archivos relacionados con el diseñ
 
 Los cuatro son archivos 3MF con `.zip` añadido al nombre: quita el `.zip` para abrirlos en el laminador (Bambu Studio, OrcaSlicer, PrusaSlicer…).
 
-## Proceso de construcción
+### Proceso de construcción
 
 El chasis ha sido fabricado mediante **impresión 3D en la universidad**, lo que permitió reducir costes y adaptar el diseño a las necesidades del proyecto.
 
@@ -49,15 +49,15 @@ El objetivo del diseño mecánico es conseguir una estructura ligera, estable y 
 
 ---
 
-# Diseño electrónico
+## Diseño electrónico
 
-## Objetivo
+### Objetivo
 
 La parte electrónica del robot se centra en el diseño y fabricación de una PCB propia para integrar los componentes necesarios para el funcionamiento del robot.
 
 La placa ha sido diseñada utilizando **KiCad**, permitiendo organizar las conexiones eléctricas, distribuir los componentes y facilitar el ensamblaje del sistema.
 
-## Elementos principales
+### Elementos principales
 
 La electrónica del robot incluye:
 
@@ -67,7 +67,7 @@ La electrónica del robot incluye:
 - PCB personalizada diseñada para el proyecto.
 - Conectores y componentes auxiliares para el montaje.
 
-## Archivos electrónicos
+### Archivos electrónicos
 
 Dentro del repositorio se incluyen los siguientes archivos relacionados con el diseño electrónico:
 
@@ -83,19 +83,19 @@ Las imágenes del diseño y fabricación de la PCB pueden consultarse en el apar
 
 ---
 
-# Diseño de software
+## Diseño de software
 
-## Objetivo
+### Objetivo
 
 El software del robot se encarga de gestionar el comportamiento general del sistema, incluyendo el control del movimiento y la interacción entre sensores, motores y componentes electrónicos.
 
-## Archivo principal
+### Archivo principal
 
 En la carpeta `software/` se incluye el archivo:
 
 - `sumo_robot_final.ino` → Código principal del robot.
 
-## Funcionalidades
+### Funcionalidades
 
 El código permite controlar distintas funciones del robot, entre ellas:
 
@@ -110,7 +110,7 @@ El código ha sido desarrollado y ajustado durante el proceso de construcción d
 
 ---
 
-# Comunicación, documentación y web
+## Comunicación, documentación y web
 
 La documentación del proyecto y la página web del equipo sirven para mostrar el progreso del robot, organizar la información técnica y presentar el trabajo realizado.
 
@@ -125,7 +125,7 @@ Esta parte incluye:
 
 ---
 
-# Organización del repositorio
+## Organización del repositorio
 
 El proyecto está organizado en distintas carpetas para facilitar el trabajo colaborativo y la documentación:
 
