@@ -27,10 +27,12 @@ La estructura incluye:
 
 En el repositorio se incluyen los siguientes archivos relacionados con el diseño mecánico:
 
-- `chasis_sumo_bot.3mf` → Modelo 3D original del chasis descargado y adaptado para el proyecto.
-- `chasis_sumo_bot.gcode.3mf` → Archivo preparado para la impresión 3D del chasis.
-- `tapa.3mf` → Modelo 3D de la tapa superior del robot.
-- `tapa.gcode.3mf` → Archivo preparado para la impresión 3D de la tapa.
+- `chasis_sumo_bot.3mf.zip` → Modelo 3D original del chasis descargado y adaptado para el proyecto.
+- `chasis_sumo_bot.gcode.3mf.zip` → Archivo preparado para la impresión 3D del chasis.
+- `tapa.3mf.zip` → Modelo 3D de la tapa superior del robot.
+- `tapa.gcode.3mf.zip` → Archivo preparado para la impresión 3D de la tapa.
+
+Los cuatro son archivos 3MF con `.zip` añadido al nombre: quita el `.zip` para abrirlos en el laminador (Bambu Studio, OrcaSlicer, PrusaSlicer…).
 
 ## Proceso de construcción
 
@@ -75,7 +77,7 @@ Dentro del repositorio se incluyen los siguientes archivos relacionados con el d
 
 Estos archivos permiten revisar, modificar y fabricar de nuevo la placa si fuese necesario.
 
-Las imágenes del diseño y fabricación de la PCB pueden consultarse en el apartado **Fotos y vídeos**.
+Las imágenes del diseño y fabricación de la PCB pueden consultarse en el apartado **Fotos**.
 
 **Responsable principal:** Carmen Sestelo Arias.
 
@@ -131,10 +133,10 @@ El proyecto está organizado en distintas carpetas para facilitar el trabajo col
 electronica/
 mecanica/
 software/
-web-proyecto/
+web/
 ```
 
 - **electronica/** → Diseño PCB y documentación electrónica.
 - **mecanica/** → Modelado, chasis y diseño estructural del robot.
 - **software/** → Código del robot y lógica de funcionamiento.
-- **web-proyecto/** → Página web y documentación visual del proyecto.
+- **web/** → Página web y documentación visual del proyecto.
