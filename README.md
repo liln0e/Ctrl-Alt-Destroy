@@ -68,4 +68,6 @@ Proyecto académico publicado bajo la [licencia MIT](./LICENSE).
 
 ## Sobre este repositorio
 
-Esta es una copia del repositorio oficial del equipo, que está en GitLab (`epse-usc/Ctrl-Alt-Destroy`), con su historial completo. Aquí la web se publica en GitHub Pages con [`.github/workflows/pages.yml`](.github/workflows/pages.yml). El archivo `.gitlab-ci.yml` se mantiene porque es el que usa el repositorio oficial.
+El proyecto empezó en septiembre de 2025 en GitHub, en [carmensesteloarias/BattleBot](https://github.com/carmensesteloarias/BattleBot). Después, por indicación del profesor, el desarrollo pasó al GitLab de la asignatura ([epse-usc/Ctrl-Alt-Destroy](https://gitlab.com/epse-usc/Ctrl-Alt-Destroy)), que es el repositorio oficial del equipo.
+
+Este repositorio es una copia del de GitLab, con su historial completo. Aquí la web se publica en GitHub Pages con [`.github/workflows/pages.yml`](.github/workflows/pages.yml). El archivo `.gitlab-ci.yml` se mantiene porque es el que usa el repositorio oficial.
