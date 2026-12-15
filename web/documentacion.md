@@ -123,7 +123,7 @@ Esta parte incluye:
 - Desarrollo de la web del proyecto.
 - Presentación visual del equipo y del robot.
 
-**Responsable principal:** Noelia Castro.
+**Responsable principal:** Noelia Castro Rodríguez.
 
 ---
 

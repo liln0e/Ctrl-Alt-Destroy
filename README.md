@@ -62,7 +62,7 @@ Documentación detallada en la web:
 |---|---|
 | **Carmen Sestelo Arias** · [@carmensesteloarias](https://github.com/carmensesteloarias) | Electrónica, diseño de la PCB, código y construcción del robot |
 | **Brais Maciñeiras Pena** · [@braisiiito](https://github.com/braisiiito) | Modelado e impresión 3D del chasis, código y coordinación |
-| **Noelia Castro** · [@liln0e](https://github.com/liln0e) | Repositorio, web, documentación y decoración del robot |
+| **Noelia Castro Rodríguez** · [@liln0e](https://github.com/liln0e) | Repositorio, web, documentación y decoración del robot |
 
 ## 💻 Ver la web en local
 
