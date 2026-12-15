@@ -44,6 +44,8 @@ Pines usados por el código final (`software/sumo_robot_final.ino`):
 | 4 | BIN1: sentido del motor B |
 | 16 | BIN2: sentido del motor B |
 
-Durante las pruebas se modificó la conexión del sensor encargado de detectar el suelo, conectándolo al pin **GPIO 34** de la **ESP32**, debido a problemas de detección.
+En la PCB, la señal del sensor de línea (borna J4, pin 3) va a **GPIO 36** (SENSOR_VP). Durante las pruebas, por problemas de detección, se recableó a mano a **GPIO 34**, que es el que usa el código; la PCB no refleja este cambio.
+
+En el archivo de PCB los valores de algunos componentes aparecen como «1km», «2km», «0.22 uf» y «0.1 uf»; los correctos son 1 kΩ, 2 kΩ, 0,22 µF y 0,1 µF, como en el esquemático.
 
 **Responsable principal:** Carmen Sestelo Arias.

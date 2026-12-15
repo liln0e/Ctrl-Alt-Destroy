@@ -13,7 +13,9 @@ En **Ctrl+Alt+Destroy** somos un equipo dedicado al diseño y construcción de u
 
 Nuestro objetivo es aplicar conocimientos de ingeniería, diseño y programación para construir un robot eficiente, bien documentado y capaz de integrar correctamente todos sus componentes, fomentando el trabajo en equipo y el aprendizaje práctico.
 
-En esta web se recoge la documentación del proyecto, incluyendo el diseño mecánico, electrónico, software, costes y avances del robot.
+En esta web se recoge la documentación del proyecto, incluyendo el diseño mecánico, electrónico y de software, los costes y las fotos del robot.
+
+Código, PCB y modelos 3D: [repositorio en GitHub](https://github.com/liln0e/Ctrl-Alt-Destroy).
 
 Proyecto de la asignatura [Tecnología eléctrica](https://www.usc.gal/es/estudios/grados/ingenieria-arquitectura/grado-robotica-2a-edicion/20252026/tecnologia-electrica-19946-19042-2-105699) del Grado en Robótica (EPSE, USC).
 

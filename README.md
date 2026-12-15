@@ -48,9 +48,9 @@ Ctrl-Alt-Destroy/
 
 Documentación detallada en la web:
 
-- [Documentación técnica](web/documentacion.md)
-- [Costes](web/costes.md)
-- [Fotos del proceso](web/fotos.md)
+- [Documentación técnica](https://liln0e.github.io/Ctrl-Alt-Destroy/documentacion.html)
+- [Costes](https://liln0e.github.io/Ctrl-Alt-Destroy/costes.html)
+- [Fotos del proceso](https://liln0e.github.io/Ctrl-Alt-Destroy/fotos.html)
 
 ## 👥 Equipo
 

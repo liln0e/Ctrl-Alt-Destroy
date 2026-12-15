@@ -41,7 +41,7 @@ El chasis ha sido fabricado mediante **impresión 3D en la universidad**, lo que
 Durante el montaje fue necesario realizar algunas modificaciones respecto al diseño inicial:
 
 - Se realizaron agujeros adicionales para adaptar correctamente la fijación de los tornillos de los motores, ya que las medidas iniciales no coincidían completamente.
-- Se modificó la conexión del sensor encargado de detectar el suelo, conectándolo al pin **GPIO 34** de la **ESP32**, debido a problemas de detección durante las pruebas.
+- También se cambió la conexión del sensor de línea; el detalle está en [Diseño electrónico](#diseño-electrónico).
 
 El objetivo del diseño mecánico es conseguir una estructura ligera, estable y resistente que permita alojar correctamente la electrónica, motores, batería y sensores.
 
@@ -78,6 +78,8 @@ Dentro del repositorio se incluyen los siguientes archivos relacionados con el d
 Estos archivos permiten revisar, modificar y fabricar de nuevo la placa si fuese necesario.
 
 Las imágenes del diseño y fabricación de la PCB pueden consultarse en el apartado **Fotos**.
+
+En la PCB, la señal del sensor de línea (borna J4, pin 3) va a **GPIO 36** (SENSOR_VP). Durante las pruebas, por problemas de detección, se recableó a mano a **GPIO 34**, que es el que usa el código; la PCB no refleja este cambio.
 
 **Responsable principal:** Carmen Sestelo Arias.
 
