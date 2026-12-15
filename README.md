@@ -30,7 +30,7 @@
 **Ctrl+Alt+Destroy** es un robot BattleBot desarrollado como proyecto de la asignatura **Tecnología eléctrica** del Grado en Robótica. Junta electrónica, modelado e impresión 3D, programación y documentación técnica en un robot funcional que compitió en el torneo de la asignatura.
 
 - **Electrónica:** PCB propia diseñada en KiCad, con una ESP32 como controlador principal.
-- **Mecánica:** chasis y tapa modelados e impresos en 3D.
+- **Mecánica:** chasis y tapa diseñados por el equipo e impresos en 3D.
 - **Software:** código Arduino para el control de motores, la lectura de sensores y la lógica de combate.
 - **Documentación:** web hecha con Jekyll, con documentación técnica, costes y fotos del proceso.
 
@@ -62,7 +62,7 @@ Documentación detallada en la web:
 |---|---|
 | **Carmen Sestelo Arias** · [@carmensesteloarias](https://github.com/carmensesteloarias) | Electrónica, diseño de la PCB, código y construcción del robot |
 | **Brais Maciñeiras Pena** · [@braisiiito](https://github.com/braisiiito) | Modelado e impresión 3D del chasis, código y coordinación |
-| **Noelia Castro Rodríguez** · [@liln0e](https://github.com/liln0e) | Repositorio, web, documentación y decoración del robot |
+| **Noelia Castro** · [@liln0e](https://github.com/liln0e) | Repositorio, web, documentación y decoración del robot |
 
 ## 💻 Ver la web en local
 

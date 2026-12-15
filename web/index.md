@@ -51,7 +51,7 @@ GitHub: [@braisiiito](https://github.com/braisiiito)
 
 ---
 
-### Noelia Castro Rodríguez
+### Noelia Castro
 
 GitHub: [@liln0e](https://github.com/liln0e)
 

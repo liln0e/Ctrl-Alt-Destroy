@@ -27,7 +27,7 @@ La estructura incluye:
 
 En el repositorio se incluyen los siguientes archivos relacionados con el diseño mecánico:
 
-- `chasis_sumo_bot.3mf.zip` → Modelo 3D original del chasis descargado y adaptado para el proyecto.
+- `chasis_sumo_bot.3mf.zip` → Modelo 3D del chasis, diseñado por el equipo para este robot.
 - `chasis_sumo_bot.gcode.3mf.zip` → Archivo preparado para la impresión 3D del chasis.
 - `tapa.3mf.zip` → Modelo 3D de la tapa superior del robot.
 - `tapa.gcode.3mf.zip` → Archivo preparado para la impresión 3D de la tapa.
@@ -123,7 +123,7 @@ Esta parte incluye:
 - Desarrollo de la web del proyecto.
 - Presentación visual del equipo y del robot.
 
-**Responsable principal:** Noelia Castro Rodríguez.
+**Responsable principal:** Noelia Castro.
 
 ---
 

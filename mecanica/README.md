@@ -6,7 +6,7 @@ En esta carpeta se incluye la documentación mecánica necesaria para la constru
 
 Los siguientes archivos corresponden al diseño e impresión del chasis del robot:
 
-- `chasis_sumo_bot.3mf.zip` → Modelo 3D original del chasis descargado y adaptado para el proyecto.
+- `chasis_sumo_bot.3mf.zip` → Modelo 3D del chasis, diseñado por el equipo para este robot.
 - `chasis_sumo_bot.gcode.3mf.zip` → Archivo preparado para la impresión 3D del chasis.
 - `tapa.3mf.zip` → Modelo 3D de la tapa superior del robot.
 - `tapa.gcode.3mf.zip` → Archivo preparado para la impresión 3D de la tapa.
